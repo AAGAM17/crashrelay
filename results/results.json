@@ -1,0 +1,450 @@
+{
+  "detector": {
+    "crash": {
+      "traces": 300,
+      "alerts": 300,
+      "alert_rate": 1.0,
+      "should_alert": true,
+      "reasons": {
+        "impact, stop and stillness": 300
+      }
+    },
+    "pothole": {
+      "traces": 300,
+      "alerts": 0,
+      "alert_rate": 0.0,
+      "should_alert": false,
+      "reasons": {
+        "spike too short (pothole or bump)": 227,
+        "no impact above threshold": 73
+      }
+    },
+    "speed_breaker_then_stop": {
+      "traces": 300,
+      "alerts": 63,
+      "alert_rate": 0.21,
+      "should_alert": false,
+      "reasons": {
+        "spike too short (pothole or bump)": 32,
+        "impact, stop and stillness": 63,
+        "no impact above threshold": 205
+      }
+    },
+    "hard_brake": {
+      "traces": 300,
+      "alerts": 0,
+      "alert_rate": 0.0,
+      "should_alert": false,
+      "reasons": {
+        "no impact above threshold": 300
+      }
+    },
+    "dropped_phone": {
+      "traces": 300,
+      "alerts": 0,
+      "alert_rate": 0.0,
+      "should_alert": false,
+      "reasons": {
+        "not moving before impact (dropped phone)": 295,
+        "spike too short (pothole or bump)": 5
+      }
+    },
+    "fall_and_get_up": {
+      "traces": 300,
+      "alerts": 0,
+      "alert_rate": 0.0,
+      "should_alert": false,
+      "reasons": {
+        "rider moving after stop (got up)": 298,
+        "not moving before impact (dropped phone)": 1,
+        "spike too short (pothole or bump)": 1
+      }
+    }
+  },
+  "relay": {
+    "10_0.05": {
+      "traffic": 10,
+      "app_share": 0.05,
+      "baseline": {
+        "median_min": 48.445680646183995,
+        "p90_min": 137.60269058256355,
+        "within_golden_hour": 0.581,
+        "not_sent_in_4h": 0.016750000000000043
+      },
+      "crashrelay": {
+        "median_min": 36.33967156428426,
+        "p90_min": 104.60569259737818,
+        "within_golden_hour": 0.71125,
+        "not_sent_in_4h": 0.002874999999999961
+      }
+    },
+    "10_0.1": {
+      "traffic": 10,
+      "app_share": 0.1,
+      "baseline": {
+        "median_min": 49.01198466182101,
+        "p90_min": 135.25868921126803,
+        "within_golden_hour": 0.574375,
+        "not_sent_in_4h": 0.019625000000000004
+      },
+      "crashrelay": {
+        "median_min": 29.53274332599959,
+        "p90_min": 82.86971638152444,
+        "within_golden_hour": 0.80025,
+        "not_sent_in_4h": 0.0007500000000000284
+      }
+    },
+    "10_0.2": {
+      "traffic": 10,
+      "app_share": 0.2,
+      "baseline": {
+        "median_min": 49.286890886831365,
+        "p90_min": 137.17268674021807,
+        "within_golden_hour": 0.576625,
+        "not_sent_in_4h": 0.017000000000000015
+      },
+      "crashrelay": {
+        "median_min": 22.43118873615431,
+        "p90_min": 59.64207365067273,
+        "within_golden_hour": 0.901375,
+        "not_sent_in_4h": 0.00012500000000004174
+      }
+    },
+    "10_0.4": {
+      "traffic": 10,
+      "app_share": 0.4,
+      "baseline": {
+        "median_min": 49.24662597148338,
+        "p90_min": 135.7921901002747,
+        "within_golden_hour": 0.575875,
+        "not_sent_in_4h": 0.017249999999999988
+      },
+      "crashrelay": {
+        "median_min": 15.862958244607427,
+        "p90_min": 39.18541747764738,
+        "within_golden_hour": 0.974125,
+        "not_sent_in_4h": 0.0
+      }
+    },
+    "20_0.05": {
+      "traffic": 20,
+      "app_share": 0.05,
+      "baseline": {
+        "median_min": 28.76846931716168,
+        "p90_min": 77.35589448323107,
+        "within_golden_hour": 0.820875,
+        "not_sent_in_4h": 0.0003750000000000142
+      },
+      "crashrelay": {
+        "median_min": 21.928970520801627,
+        "p90_min": 56.29445427363264,
+        "within_golden_hour": 0.915625,
+        "not_sent_in_4h": 0.00012500000000004174
+      }
+    },
+    "20_0.1": {
+      "traffic": 20,
+      "app_share": 0.1,
+      "baseline": {
+        "median_min": 28.786070577943214,
+        "p90_min": 76.75716229901954,
+        "within_golden_hour": 0.825375,
+        "not_sent_in_4h": 0.00012500000000004174
+      },
+      "crashrelay": {
+        "median_min": 18.453268351175105,
+        "p90_min": 44.69862381461783,
+        "within_golden_hour": 0.961875,
+        "not_sent_in_4h": 0.0
+      }
+    },
+    "20_0.2": {
+      "traffic": 20,
+      "app_share": 0.2,
+      "baseline": {
+        "median_min": 28.980748442205257,
+        "p90_min": 75.51783510159679,
+        "within_golden_hour": 0.82875,
+        "not_sent_in_4h": 0.00012500000000004174
+      },
+      "crashrelay": {
+        "median_min": 14.30995043442109,
+        "p90_min": 32.61459617725337,
+        "within_golden_hour": 0.990625,
+        "not_sent_in_4h": 0.0
+      }
+    },
+    "20_0.4": {
+      "traffic": 20,
+      "app_share": 0.4,
+      "baseline": {
+        "median_min": 28.980748442205257,
+        "p90_min": 75.51783510159679,
+        "within_golden_hour": 0.82875,
+        "not_sent_in_4h": 0.00012500000000004174
+      },
+      "crashrelay": {
+        "median_min": 10.870894506079244,
+        "p90_min": 22.3397563936614,
+        "within_golden_hour": 0.999125,
+        "not_sent_in_4h": 0.0
+      }
+    },
+    "40_0.05": {
+      "traffic": 40,
+      "app_share": 0.05,
+      "baseline": {
+        "median_min": 18.494861140428554,
+        "p90_min": 42.37209232843951,
+        "within_golden_hour": 0.971125,
+        "not_sent_in_4h": 0.0
+      },
+      "crashrelay": {
+        "median_min": 14.716783994644489,
+        "p90_min": 31.73333363712328,
+        "within_golden_hour": 0.99375,
+        "not_sent_in_4h": 0.0
+      }
+    },
+    "40_0.1": {
+      "traffic": 40,
+      "app_share": 0.1,
+      "baseline": {
+        "median_min": 18.57417346501178,
+        "p90_min": 41.909396793307984,
+        "within_golden_hour": 0.970625,
+        "not_sent_in_4h": 0.0
+      },
+      "crashrelay": {
+        "median_min": 12.678399220539706,
+        "p90_min": 25.76091178482821,
+        "within_golden_hour": 0.99825,
+        "not_sent_in_4h": 0.0
+      }
+    },
+    "40_0.2": {
+      "traffic": 40,
+      "app_share": 0.2,
+      "baseline": {
+        "median_min": 18.57417346501178,
+        "p90_min": 41.909396793307984,
+        "within_golden_hour": 0.970625,
+        "not_sent_in_4h": 0.0
+      },
+      "crashrelay": {
+        "median_min": 10.266629709806267,
+        "p90_min": 19.648984614031658,
+        "within_golden_hour": 0.99975,
+        "not_sent_in_4h": 0.0
+      }
+    },
+    "40_0.4": {
+      "traffic": 40,
+      "app_share": 0.4,
+      "baseline": {
+        "median_min": 18.57417346501178,
+        "p90_min": 41.909396793307984,
+        "within_golden_hour": 0.970625,
+        "not_sent_in_4h": 0.0
+      },
+      "crashrelay": {
+        "median_min": 8.283290310444226,
+        "p90_min": 14.478765520455065,
+        "within_golden_hour": 1.0,
+        "not_sent_in_4h": 0.0
+      }
+    },
+    "60_0.05": {
+      "traffic": 60,
+      "app_share": 0.05,
+      "baseline": {
+        "median_min": 15.106480686909894,
+        "p90_min": 30.773118920109468,
+        "within_golden_hour": 0.99525,
+        "not_sent_in_4h": 0.0
+      },
+      "crashrelay": {
+        "median_min": 12.313385865095928,
+        "p90_min": 23.340643037031686,
+        "within_golden_hour": 0.9995,
+        "not_sent_in_4h": 0.0
+      }
+    },
+    "60_0.1": {
+      "traffic": 60,
+      "app_share": 0.1,
+      "baseline": {
+        "median_min": 15.125317604113079,
+        "p90_min": 30.66220035806566,
+        "within_golden_hour": 0.995,
+        "not_sent_in_4h": 0.0
+      },
+      "crashrelay": {
+        "median_min": 10.672482298218656,
+        "p90_min": 19.523505824933295,
+        "within_golden_hour": 1.0,
+        "not_sent_in_4h": 0.0
+      }
+    },
+    "60_0.2": {
+      "traffic": 60,
+      "app_share": 0.2,
+      "baseline": {
+        "median_min": 15.125317604113079,
+        "p90_min": 30.66220035806566,
+        "within_golden_hour": 0.995,
+        "not_sent_in_4h": 0.0
+      },
+      "crashrelay": {
+        "median_min": 8.808074688025801,
+        "p90_min": 15.409182938331835,
+        "within_golden_hour": 1.0,
+        "not_sent_in_4h": 0.0
+      }
+    },
+    "60_0.4": {
+      "traffic": 60,
+      "app_share": 0.4,
+      "baseline": {
+        "median_min": 15.125317604113079,
+        "p90_min": 30.66220035806566,
+        "within_golden_hour": 0.995,
+        "not_sent_in_4h": 0.0
+      },
+      "crashrelay": {
+        "median_min": 7.222280782298231,
+        "p90_min": 11.96435748754568,
+        "within_golden_hour": 1.0,
+        "not_sent_in_4h": 0.0
+      }
+    },
+    "120_0.05": {
+      "traffic": 120,
+      "app_share": 0.05,
+      "baseline": {
+        "median_min": 11.974354369507044,
+        "p90_min": 19.78116036063713,
+        "within_golden_hour": 1.0,
+        "not_sent_in_4h": 0.0
+      },
+      "crashrelay": {
+        "median_min": 9.503404276426593,
+        "p90_min": 15.692556501314815,
+        "within_golden_hour": 1.0,
+        "not_sent_in_4h": 0.0
+      }
+    },
+    "120_0.1": {
+      "traffic": 120,
+      "app_share": 0.1,
+      "baseline": {
+        "median_min": 11.974354369507044,
+        "p90_min": 19.78116036063713,
+        "within_golden_hour": 1.0,
+        "not_sent_in_4h": 0.0
+      },
+      "crashrelay": {
+        "median_min": 8.216656432794288,
+        "p90_min": 13.634605211663821,
+        "within_golden_hour": 1.0,
+        "not_sent_in_4h": 0.0
+      }
+    },
+    "120_0.2": {
+      "traffic": 120,
+      "app_share": 0.2,
+      "baseline": {
+        "median_min": 11.974354369507044,
+        "p90_min": 19.78116036063713,
+        "within_golden_hour": 1.0,
+        "not_sent_in_4h": 0.0
+      },
+      "crashrelay": {
+        "median_min": 6.963293757159709,
+        "p90_min": 11.365316469243854,
+        "within_golden_hour": 1.0,
+        "not_sent_in_4h": 0.0
+      }
+    },
+    "120_0.4": {
+      "traffic": 120,
+      "app_share": 0.4,
+      "baseline": {
+        "median_min": 11.974354369507044,
+        "p90_min": 19.78116036063713,
+        "within_golden_hour": 1.0,
+        "not_sent_in_4h": 0.0
+      },
+      "crashrelay": {
+        "median_min": 5.997616193835287,
+        "p90_min": 9.775773645375123,
+        "within_golden_hour": 1.0,
+        "not_sent_in_4h": 0.0
+      }
+    },
+    "240_0.05": {
+      "traffic": 240,
+      "app_share": 0.05,
+      "baseline": {
+        "median_min": 10.135798449993386,
+        "p90_min": 14.781754469782815,
+        "within_golden_hour": 1.0,
+        "not_sent_in_4h": 0.0
+      },
+      "crashrelay": {
+        "median_min": 7.57840656876369,
+        "p90_min": 12.283580873450294,
+        "within_golden_hour": 1.0,
+        "not_sent_in_4h": 0.0
+      }
+    },
+    "240_0.1": {
+      "traffic": 240,
+      "app_share": 0.1,
+      "baseline": {
+        "median_min": 10.135798449993386,
+        "p90_min": 14.781754469782815,
+        "within_golden_hour": 1.0,
+        "not_sent_in_4h": 0.0
+      },
+      "crashrelay": {
+        "median_min": 6.612089437813391,
+        "p90_min": 10.782108767465601,
+        "within_golden_hour": 1.0,
+        "not_sent_in_4h": 0.0
+      }
+    },
+    "240_0.2": {
+      "traffic": 240,
+      "app_share": 0.2,
+      "baseline": {
+        "median_min": 10.135798449993386,
+        "p90_min": 14.781754469782815,
+        "within_golden_hour": 1.0,
+        "not_sent_in_4h": 0.0
+      },
+      "crashrelay": {
+        "median_min": 5.807805792147327,
+        "p90_min": 9.4939773980052,
+        "within_golden_hour": 1.0,
+        "not_sent_in_4h": 0.0
+      }
+    },
+    "240_0.4": {
+      "traffic": 240,
+      "app_share": 0.4,
+      "baseline": {
+        "median_min": 10.135798449993386,
+        "p90_min": 14.781754469782815,
+        "within_golden_hour": 1.0,
+        "not_sent_in_4h": 0.0
+      },
+      "crashrelay": {
+        "median_min": 5.246350723403848,
+        "p90_min": 8.771952668073123,
+        "within_golden_hour": 1.0,
+        "not_sent_in_4h": 0.0
+      }
+    }
+  }
+}
